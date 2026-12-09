@@ -1,0 +1,5 @@
+# robots.txt for PolyStruct C
+User-agent: *
+Allow: /
+
+Sitemap: https://dharmzzz.github.io/polynomials/sitemap.xml

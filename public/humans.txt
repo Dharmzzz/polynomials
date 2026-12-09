@@ -1,0 +1,11 @@
+/* TEAM */
+Author: Dharmith KIshan
+GitHub: https://github.com/Dharmzzz/polynomials
+Role: Creator & Developer
+
+/* SITE */
+Name: PolyStruct C — Mastering Polynomials in C with Structures
+Last update: 2026/12/09
+Language: English
+Standards: HTML5, CSS3, ES2022, ANSI C89/C99
+Components: React, Vite, Tailwind CSS, Lucide Icons

@@ -1,0 +1,17 @@
+{
+  "name": "PolyStruct C — Mastering Polynomials in C with Structures",
+  "short_name": "PolyStruct C",
+  "description": "Interactive educational visualizer for Polynomial Representation and Operations in C using struct Arrays.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fcf9f4",
+  "theme_color": "#0f7674",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
