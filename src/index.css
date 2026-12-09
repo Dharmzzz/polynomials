@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Warm Sand Scale */
+  --color-sand-50: #fcf9f4;
+  --color-sand-100: #f4ece0;
+  --color-sand-200: #e7d9c3;
+  --color-sand-300: #d6c09e;
+  --color-sand-400: #c0a074;
+  --color-sand-500: #a78252;
+
+  /* Rich Cocoa Scale */
+  --color-cocoa-50: #faf6f3;
+  --color-cocoa-100: #efe5dc;
+  --color-cocoa-200: #dfd0c1;
+  --color-cocoa-300: #c3a890;
+  --color-cocoa-400: #9f7c60;
+  --color-cocoa-500: #825e43;
+  --color-cocoa-600: #6b4b35;
+  --color-cocoa-700: #553a28;
+  --color-cocoa-800: #402b1e;
+  --color-cocoa-900: #2c1d14;
+  --color-cocoa-950: #1c120c;
+
+  /* Vibrant Turquoise Scale */
+  --color-turquoise-50: #eefcfc;
+  --color-turquoise-100: #d2f6f4;
+  --color-turquoise-200: #aaece9;
+  --color-turquoise-300: #70deda;
+  --color-turquoise-400: #33c8c3;
+  --color-turquoise-500: #16aba6;
+  --color-turquoise-600: #0f7674;
+  --color-turquoise-700: #0d5e5d;
+  --color-turquoise-800: #104b4b;
+  --color-turquoise-900: #123e3e;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  code, pre {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom cocoa scrollbar for dark code blocks */
+.code-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.code-scroll::-webkit-scrollbar-track {
+  background: #1c120c;
+}
+
+.code-scroll::-webkit-scrollbar-thumb {
+  background: #553a28;
+  border-radius: 9999px;
+}
+
+.code-scroll::-webkit-scrollbar-thumb:hover {
+  background: #0f7674;
+}
+
+@keyframes pulse-border {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(22, 171, 166, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(22, 171, 166, 0);
+  }
+}
+
+.animate-merge-flash {
+  animation: pulse-border 1.4s ease-in-out infinite;
+}
